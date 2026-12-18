@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Static Game Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>My Game Site</h1>
+    <a
+      class="play-link"
+      href="https://www.kodub.com/apps/polytrack"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Play PolyTrack (External)
+    </a>
+  </header>
+
+  <main class="container">
+    <p class="note">
+      Official PolyTrack blocks third-party iframe embedding, so it opens in a new tab. Below is a starter canvas game hosted right here.
+    </p>
+
+    <div class="hud">
+      <span>Score: <strong id="score">0</strong></span>
+      <button id="reset-btn" type="button">Reset</button>
+    </div>
+
+    <canvas id="game-canvas" width="600" height="380"></canvas>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
